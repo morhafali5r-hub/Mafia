@@ -27,54 +27,60 @@
     }
 
     :root {
-      --bg-page: #ede4cf;
-      --bg-paper: #fbf7ec;
+      --font-main: 'Gali', 'Thmanyah-Medium', serif;
+      --font-display: 'Thmanyah-Black', 'Gali', serif;
+      --font-cards: 'V1', 'Thmanyah-Medium', serif;
+
+      --bg-page: #e9dec6;
+      --bg-paper: #fcf8ee;
       --bg-card: #f5eedb;
-      --bg-card-alt: #ebe1c9;
-      --ink-primary: #271a10;
-      --ink-secondary: #5c4632;
-      --ink-muted: #846f58;
-      --crimson: #7c1919;
-      --crimson-dark: #540e0e;
-      --crimson-soft: rgba(124, 25, 25, 0.1);
-      --gold: #a87e2d;
-      --gold-soft: rgba(168, 126, 45, 0.14);
-      --emerald: #1f5c3a;
-      --emerald-soft: rgba(31, 92, 58, 0.11);
-      --navy: #1d3b5c;
-      --navy-soft: rgba(29, 59, 92, 0.11);
-      --border-main: #cbb994;
-      --border-strong: #8c734b;
-      --shadow-card: 0 6px 20px rgba(39, 26, 16, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.7);
-      --shadow-btn: 0 4px 0 #4d3822;
-      --shadow-btn-crimson: 0 4px 0 #4a0d0d;
-      --radius-lg: 18px;
-      --radius-md: 12px;
-      --radius-sm: 8px;
+      --bg-card-alt: #eae0c7;
+      --ink-primary: #24170d;
+      --ink-secondary: #543e2b;
+      --ink-muted: #7d6750;
+      --crimson: #7f171b;
+      --crimson-dark: #4f0b0e;
+      --crimson-soft: rgba(127, 23, 27, 0.09);
+      --gold: #a97c29;
+      --gold-light: #d1a954;
+      --gold-soft: rgba(169, 124, 41, 0.14);
+      --emerald: #1c5938;
+      --emerald-soft: rgba(28, 89, 56, 0.11);
+      --navy: #1b3a5c;
+      --navy-soft: rgba(27, 58, 92, 0.11);
+      --border-main: #cab68f;
+      --border-strong: #876c42;
+      --shadow-card: 0 4px 14px rgba(36, 23, 13, 0.09);
+      --shadow-btn: 0 4px 0 #533b22;
+      --shadow-btn-crimson: 0 4px 0 #470a0d;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
     }
 
     body.theme-noir {
-      --bg-page: #110d0b;
-      --bg-paper: #1b1512;
-      --bg-card: #241c17;
-      --bg-card-alt: #2e241d;
-      --ink-primary: #f2e8d5;
+      --bg-page: #0e0a08;
+      --bg-paper: #191310;
+      --bg-card: #231b16;
+      --bg-card-alt: #2d231c;
+      --ink-primary: #f4ead6;
       --ink-secondary: #cbb99b;
-      --ink-muted: #968369;
-      --crimson: #b32626;
-      --crimson-dark: #7d1515;
-      --crimson-soft: rgba(179, 38, 38, 0.18);
-      --gold: #d4a84f;
-      --gold-soft: rgba(212, 168, 79, 0.16);
-      --emerald: #3a9462;
-      --emerald-soft: rgba(58, 148, 98, 0.16);
-      --navy: #5085be;
-      --navy-soft: rgba(80, 133, 190, 0.16);
-      --border-main: #453528;
-      --border-strong: #735a3c;
-      --shadow-card: 0 8px 28px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 240, 210, 0.05);
-      --shadow-btn: 0 4px 0 #0a0705;
-      --shadow-btn-crimson: 0 4px 0 #470a0a;
+      --ink-muted: #98846a;
+      --crimson: #b8292d;
+      --crimson-dark: #7a1316;
+      --crimson-soft: rgba(184, 41, 45, 0.18);
+      --gold: #d6aa4f;
+      --gold-light: #ebd089;
+      --gold-soft: rgba(214, 170, 79, 0.16);
+      --emerald: #3a9664;
+      --emerald-soft: rgba(58, 150, 100, 0.16);
+      --navy: #548bc4;
+      --navy-soft: rgba(84, 139, 196, 0.16);
+      --border-main: #473628;
+      --border-strong: #7a5e3c;
+      --shadow-card: 0 14px 36px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 240, 205, 0.06);
+      --shadow-btn: 0 4px 0 #070504;
+      --shadow-btn-crimson: 0 4px 0 #45090b;
     }
 
     * {
@@ -88,32 +94,39 @@
       min-height: 100vh;
       background-color: var(--bg-page);
       color: var(--ink-primary);
-      font-family: 'V1', 'Thmanyah-Medium', serif;
-      line-height: 1.65;
+      font-family: var(--font-main);
+      font-size: 16.5px;
+      line-height: 1.8;
       overflow-x: hidden;
-      transition: background-color 0.28s ease, color 0.28s ease;
     }
 
-    /* Subtle vintage paper grain overlay */
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.045;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    button, .clickable, .mode-tile, .player-card, .step-btn, .seg-btn, .icon-btn {
+      touch-action: manipulation;
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes cardReveal {
+      0% { opacity: 0; transform: scale(0.95) rotateX(10deg); }
+      100% { opacity: 1; transform: scale(1) rotateX(0); }
     }
 
     .app-shell {
       position: relative;
       z-index: 1;
-      max-width: 760px;
+      max-width: 780px;
       margin: 0 auto;
-      padding: 16px 14px 48px;
+      padding: 18px 14px 56px;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
+    }
+
+    #appRoot.screen-enter > section {
+      animation: fadeSlideIn 0.2s ease-out;
     }
 
     /* Top Header */
@@ -122,34 +135,35 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 10px 14px;
-      background: var(--bg-paper);
+      padding: 11px 16px;
+      background: linear-gradient(180deg, var(--bg-paper) 0%, var(--bg-card) 100%);
       border: 1.5px solid var(--border-main);
+      border-bottom: 2px solid var(--border-strong);
       border-radius: var(--radius-lg);
       box-shadow: var(--shadow-card);
-      margin-bottom: 18px;
+      margin-bottom: 20px;
     }
 
     .brand-mini {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
       cursor: pointer;
     }
 
     .brand-seal {
-      width: 38px;
-      height: 38px;
+      width: 42px;
+      height: 42px;
       border-radius: 50%;
-      background: var(--crimson);
-      color: #fbf7ec;
+      background: radial-gradient(circle at 35% 30%, #9e2226 0%, var(--crimson) 62%, var(--crimson-dark) 100%);
+      color: #fcf8ee;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Gali', serif;
-      font-size: 19px;
-      border: 2px solid var(--gold);
-      box-shadow: 0 2px 6px rgba(124, 25, 25, 0.35);
+      font-family: var(--font-main);
+      font-size: 21px;
+      border: 2px solid var(--gold-light);
+      box-shadow: 0 3px 10px rgba(127, 23, 27, 0.38), inset 0 1px 2px rgba(255, 235, 200, 0.35);
       flex-shrink: 0;
     }
 
@@ -160,63 +174,79 @@
     }
 
     .brand-title {
-      font-family: 'Thmanyah-Black', serif;
-      font-size: 1.18rem;
+      font-family: var(--font-display);
+      font-size: 1.22rem;
       color: var(--ink-primary);
+      letter-spacing: 0.2px;
     }
 
     .brand-sub {
-      font-family: 'Gali', serif;
-      font-size: 0.78rem;
+      font-family: var(--font-main);
+      font-size: 0.82rem;
       color: var(--gold);
     }
 
     .topbar-actions {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
     .icon-btn {
-      background: var(--bg-card);
+      background: var(--bg-paper);
       color: var(--ink-primary);
       border: 1.5px solid var(--border-main);
-      border-radius: 10px;
-      padding: 7px 11px;
-      font-family: 'Thmanyah-Medium', serif;
-      font-size: 0.85rem;
+      border-radius: 11px;
+      padding: 7px 12px;
+      font-family: var(--font-main);
+      font-size: 0.9rem;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      transition: transform 0.12s ease, background 0.15s ease;
-    }
-
-    .icon-btn:active {
-      transform: translateY(2px);
+      box-shadow: 0 2px 0 var(--border-main);
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
     }
 
     .icon-btn:hover {
       background: var(--bg-card-alt);
+      border-color: var(--gold);
+    }
+
+    .icon-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 0 0 var(--border-main);
     }
 
     /* Classic Double-Framed Paper Card */
     .paper-card {
-      background: var(--bg-paper);
+      background: linear-gradient(180deg, var(--bg-paper) 0%, var(--bg-card) 100%);
       border: 1.5px solid var(--border-main);
       border-radius: var(--radius-lg);
-      padding: 22px 18px;
+      padding: 26px 22px;
       box-shadow: var(--shadow-card);
       position: relative;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+
+    .paper-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), var(--crimson), var(--gold), transparent);
+      opacity: 0.75;
     }
 
     .paper-card::after {
       content: "";
       position: absolute;
-      inset: 6px;
-      border: 1px dashed rgba(168, 126, 45, 0.28);
-      border-radius: 13px;
+      inset: 7px;
+      border: 1px solid rgba(169, 124, 41, 0.25);
+      border-radius: 14px;
       pointer-events: none;
     }
 
@@ -232,64 +262,71 @@
     }
 
     .hero-title {
-      font-family: 'Thmanyah-Black', serif;
-      font-size: clamp(1.85rem, 6vw, 2.55rem);
+      font-family: var(--font-display);
+      font-size: clamp(1.95rem, 6.2vw, 2.7rem);
       color: var(--ink-primary);
       text-align: center;
       line-height: 1.25;
-      margin-bottom: 6px;
+      margin-bottom: 8px;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5);
     }
 
     .hero-ornament {
-      font-family: 'Gali', serif;
+      font-family: var(--font-main);
       color: var(--crimson);
       text-align: center;
-      font-size: 1.08rem;
-      margin-bottom: 14px;
-      letter-spacing: 0.5px;
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      letter-spacing: 3px;
     }
 
     .section-title {
-      font-family: 'Thmanyah-Black', serif;
-      font-size: 1.25rem;
+      font-family: var(--font-display);
+      font-size: 1.24rem;
       color: var(--ink-primary);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       display: flex;
       align-items: center;
       gap: 8px;
     }
 
     .sub-title {
-      font-family: 'Thmanyah-Medium', serif;
-      font-size: 1.02rem;
-      color: var(--ink-secondary);
+      font-family: var(--font-main);
+      font-size: 1.06rem;
+      color: var(--crimson);
       margin-bottom: 8px;
+      letter-spacing: 0.2px;
     }
 
     .muted {
+      font-family: var(--font-main);
       color: var(--ink-muted);
-      font-size: 0.92rem;
+      font-size: 0.94rem;
     }
 
+    /* Badges & Cards use Qalam (V1) */
     .gali-badge {
-      font-family: 'Gali', serif;
-      display: inline-block;
-      padding: 2px 10px;
+      font-family: var(--font-cards);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2px 11px;
       border-radius: 999px;
       font-size: 0.86rem;
       border: 1px solid var(--gold);
       background: var(--gold-soft);
       color: var(--ink-primary);
+      min-width: 28px;
     }
 
     /* Classic 3D Retro Press Buttons */
     .btn {
-      font-family: 'Thmanyah-Medium', serif;
-      font-size: 1rem;
+      font-family: var(--font-main);
+      font-size: 1.05rem;
       padding: 12px 18px;
       border-radius: var(--radius-md);
       border: 1.5px solid var(--border-strong);
-      background: var(--bg-card);
+      background: linear-gradient(180deg, var(--bg-paper) 0%, var(--bg-card-alt) 100%);
       color: var(--ink-primary);
       box-shadow: var(--shadow-btn);
       cursor: pointer;
@@ -308,7 +345,7 @@
 
     .btn:active:not(:disabled) {
       transform: translateY(3px);
-      box-shadow: 0 1px 0 #4d3822;
+      box-shadow: 0 1px 0 #533b22;
     }
 
     .btn:disabled {
@@ -317,44 +354,44 @@
     }
 
     .btn-crimson {
-      background: var(--crimson);
-      color: #fbf7ec;
+      background: linear-gradient(180deg, #961d22 0%, var(--crimson) 100%);
+      color: #fcf8ee;
       border-color: var(--crimson-dark);
       box-shadow: var(--shadow-btn-crimson);
     }
 
     .btn-crimson:active:not(:disabled) {
-      box-shadow: 0 1px 0 #4a0d0d;
+      box-shadow: 0 1px 0 #470a0d;
     }
 
     .btn-gold {
-      background: var(--gold);
-      color: #fbf7ec;
-      border-color: #7c5b1c;
-      box-shadow: 0 4px 0 #664913;
+      background: linear-gradient(180deg, #be8f34 0%, var(--gold) 100%);
+      color: #fcf8ee;
+      border-color: #7a5819;
+      box-shadow: 0 4px 0 #634611;
     }
 
     .btn-gold:active:not(:disabled) {
-      box-shadow: 0 1px 0 #664913;
+      box-shadow: 0 1px 0 #634611;
     }
 
     .btn-emerald {
-      background: var(--emerald);
-      color: #fbf7ec;
-      border-color: #143f27;
-      box-shadow: 0 4px 0 #0f301d;
+      background: linear-gradient(180deg, #257047 0%, var(--emerald) 100%);
+      color: #fcf8ee;
+      border-color: #123b24;
+      box-shadow: 0 4px 0 #0e2e1c;
     }
 
     .btn-sm {
-      padding: 8px 13px;
-      font-size: 0.88rem;
+      padding: 8px 14px;
+      font-size: 0.92rem;
       width: auto;
-      box-shadow: 0 3px 0 #4d3822;
+      box-shadow: 0 3px 0 #533b22;
     }
 
     .btn-sm:active:not(:disabled) {
       transform: translateY(2px);
-      box-shadow: 0 1px 0 #4d3822;
+      box-shadow: 0 1px 0 #533b22;
     }
 
     .btn-row {
@@ -367,14 +404,17 @@
       .btn-row.stack-mobile {
         grid-template-columns: 1fr;
       }
+      .paper-card {
+        padding: 20px 15px;
+      }
     }
 
     /* Mode Selector Cards */
     .mode-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-top: 14px;
+      gap: 14px;
+      margin-top: 18px;
     }
 
     @media (max-width: 560px) {
@@ -384,22 +424,41 @@
     }
 
     .mode-tile {
-      background: var(--bg-card);
+      background: linear-gradient(180deg, var(--bg-paper) 0%, var(--bg-card) 100%);
       border: 1.5px solid var(--border-main);
       border-radius: var(--radius-md);
-      padding: 16px 14px;
+      padding: 18px 16px;
       text-align: right;
       cursor: pointer;
-      transition: transform 0.14s ease, border-color 0.18s ease, background 0.18s ease;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.16s ease, border-color 0.2s ease, box-shadow 0.2s ease;
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      box-shadow: 0 3px 0 var(--border-main);
+      gap: 8px;
+      box-shadow: 0 4px 0 var(--border-main), 0 6px 14px rgba(36, 23, 13, 0.06);
+    }
+
+    .mode-tile::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--gold), var(--crimson));
+      opacity: 0.65;
+      transition: opacity 0.2s ease;
     }
 
     .mode-tile:hover {
       border-color: var(--crimson);
       transform: translateY(-2px);
+      box-shadow: 0 6px 0 var(--border-strong), 0 10px 22px rgba(127, 23, 27, 0.10);
+    }
+
+    .mode-tile:hover::before {
+      opacity: 1;
     }
 
     .mode-tile:active {
@@ -411,20 +470,31 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-family: 'Thmanyah-Black', serif;
-      font-size: 1.12rem;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
       color: var(--ink-primary);
     }
 
     .mode-tile .tile-symbol {
-      font-size: 1.35rem;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--crimson-soft);
+      border: 1px solid rgba(127, 23, 27, 0.25);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
       color: var(--crimson);
+      flex-shrink: 0;
     }
 
     .mode-tile .tile-desc {
-      font-size: 0.88rem;
+      font-family: var(--font-main);
+      font-size: 0.94rem;
       color: var(--ink-secondary);
-      line-height: 1.5;
+      line-height: 1.65;
     }
 
     /* Form Controls */
@@ -434,35 +504,37 @@
 
     .field label {
       display: block;
-      font-family: 'Thmanyah-Medium', serif;
-      font-size: 0.94rem;
+      font-family: var(--font-main);
+      font-size: 0.98rem;
       margin-bottom: 6px;
       color: var(--ink-primary);
     }
 
     .input, .select, .textarea {
       width: 100%;
-      padding: 11px 13px;
+      padding: 11px 14px;
       border-radius: var(--radius-sm);
       border: 1.5px solid var(--border-main);
       background: var(--bg-paper);
       color: var(--ink-primary);
-      font-family: 'V1', serif;
+      font-family: var(--font-cards);
       font-size: 1rem;
       outline: none;
-      transition: border-color 0.18s ease;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
     }
 
     .input:focus, .select:focus, .textarea:focus {
       border-color: var(--crimson);
+      box-shadow: 0 0 0 3px var(--crimson-soft);
     }
 
     .code-input {
-      font-family: 'Thmanyah-Black', monospace;
+      font-family: var(--font-cards);
       letter-spacing: 6px;
       text-align: center;
       text-transform: uppercase;
-      font-size: 1.35rem;
+      font-size: 1.4rem;
+      font-weight: bold;
     }
 
     /* Segmented Toggle */
@@ -479,27 +551,27 @@
     .seg-btn {
       padding: 9px 10px;
       border: none;
-      border-radius: 9px;
+      border-radius: 10px;
       background: transparent;
       color: var(--ink-secondary);
-      font-family: 'Thmanyah-Medium', serif;
-      font-size: 0.92rem;
+      font-family: var(--font-main);
+      font-size: 0.95rem;
       cursor: pointer;
-      transition: background 0.18s ease, color 0.18s ease;
+      transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
     }
 
     .seg-btn.active {
-      background: var(--crimson);
-      color: #fbf7ec;
-      box-shadow: 0 2px 6px rgba(124, 25, 25, 0.25);
+      background: linear-gradient(180deg, #961d22 0%, var(--crimson) 100%);
+      color: #fcf8ee;
+      box-shadow: 0 2px 8px rgba(127, 23, 27, 0.3);
     }
 
-    /* Role Counter Rows */
+    /* Role Counter Rows (Roles & Cards in V1 / Qalam) */
     .role-list {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-bottom: 12px;
+      gap: 9px;
+      margin-bottom: 14px;
     }
 
     .role-row {
@@ -507,28 +579,34 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 10px 12px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-main);
+      padding: 11px 14px;
+      background: var(--bg-paper);
+      border: 1.5px solid var(--border-main);
       border-radius: var(--radius-sm);
+      box-shadow: 0 2px 6px rgba(36, 23, 13, 0.04);
     }
 
     .role-info {
       display: flex;
       flex-direction: column;
+      gap: 2px;
     }
 
     .role-name {
-      font-family: 'Thmanyah-Medium', serif;
-      font-size: 0.98rem;
+      font-family: var(--font-cards);
+      font-size: 1.05rem;
+      font-weight: 600;
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
+      color: var(--ink-primary);
     }
 
     .role-mini-desc {
-      font-size: 0.8rem;
+      font-family: var(--font-main);
+      font-size: 0.85rem;
       color: var(--ink-muted);
+      line-height: 1.5;
     }
 
     .team-dot {
@@ -536,6 +614,7 @@
       height: 9px;
       border-radius: 50%;
       display: inline-block;
+      flex-shrink: 0;
     }
 
     .team-mafia { background: var(--crimson); }
@@ -550,44 +629,72 @@
     }
 
     .step-btn {
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
       border: 1.5px solid var(--border-strong);
-      background: var(--bg-paper);
+      background: var(--bg-card);
       color: var(--ink-primary);
-      font-family: 'Thmanyah-Black', serif;
-      font-size: 1.05rem;
+      font-family: var(--font-cards);
+      font-size: 1.15rem;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
+      box-shadow: 0 2px 0 var(--border-main);
+      transition: transform 0.1s ease;
+    }
+
+    .step-btn:active:not(:disabled) {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+
+    .step-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    .cap-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 14px;
+      background: var(--bg-card-alt);
+      border: 1.5px solid var(--gold);
+      border-radius: var(--radius-sm);
+      margin-bottom: 12px;
     }
 
     .step-val {
-      min-width: 22px;
+      min-width: 24px;
       text-align: center;
-      font-family: 'Thmanyah-Black', serif;
-      font-size: 1rem;
+      font-family: var(--font-cards);
+      font-size: 1.08rem;
+      font-weight: 700;
     }
 
-    /* Player Chips / Roster */
+    /* Player Chips / Roster (Names in V1 / Qalam) */
     .player-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(154px, 1fr));
       gap: 10px;
     }
 
     .player-card {
-      background: var(--bg-card);
+      background: var(--bg-paper);
       border: 1.5px solid var(--border-main);
       border-radius: var(--radius-md);
-      padding: 11px 12px;
+      padding: 12px 13px;
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 5px;
       position: relative;
-      transition: border-color 0.15s ease, transform 0.12s ease;
+      box-shadow: 0 3px 0 rgba(135, 108, 66, 0.22);
+      transition: border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
     }
 
     .player-card.clickable {
@@ -596,17 +703,18 @@
 
     .player-card.clickable:hover {
       border-color: var(--crimson);
-      transform: translateY(-1px);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 12px rgba(127, 23, 27, 0.12);
     }
 
     .player-card.selected {
       border-color: var(--crimson);
       background: var(--crimson-soft);
-      box-shadow: 0 0 0 2px rgba(124, 25, 25, 0.2);
+      box-shadow: 0 0 0 2px rgba(127, 23, 27, 0.22);
     }
 
     .player-card.dead {
-      opacity: 0.58;
+      opacity: 0.56;
       background: var(--bg-card-alt);
       text-decoration: line-through;
     }
@@ -618,24 +726,26 @@
     }
 
     .player-name {
-      font-family: 'Thmanyah-Medium', serif;
-      font-size: 1rem;
+      font-family: var(--font-cards);
+      font-size: 1.08rem;
+      font-weight: 600;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 6px;
+      color: var(--ink-primary);
     }
 
     .tag {
+      font-family: var(--font-cards);
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      padding: 2px 8px;
-      border-radius: 6px;
-      font-family: 'Thmanyah-Medium', serif;
-      font-size: 0.76rem;
+      padding: 2px 9px;
+      border-radius: 7px;
+      font-size: 0.82rem;
       border: 1px solid var(--border-main);
-      background: var(--bg-paper);
+      background: var(--bg-card);
       color: var(--ink-secondary);
       width: fit-content;
     }
@@ -645,81 +755,101 @@
     .tag-neutral { background: var(--gold-soft); color: var(--gold); border-color: var(--gold); }
     .tag-mod { background: var(--navy-soft); color: var(--navy); border-color: var(--navy); }
 
-    /* Secret Role Card (Vintage Playing Card Style) */
+    /* Secret Role Card (Vintage Playing Card Style — Qalam V1) */
     .secret-card {
-      background: linear-gradient(155deg, var(--bg-paper) 0%, var(--bg-card-alt) 100%);
+      background: radial-gradient(circle at top, var(--bg-paper) 0%, var(--bg-card-alt) 100%);
       border: 2.5px solid var(--gold);
-      border-radius: 20px;
-      padding: 26px 20px;
+      border-radius: 22px;
+      padding: 30px 22px;
       text-align: center;
-      box-shadow: 0 12px 30px rgba(39, 26, 16, 0.16);
+      box-shadow: 0 14px 34px rgba(36, 23, 13, 0.18), inset 0 0 0 5px var(--bg-paper), inset 0 0 0 6.5px rgba(169, 124, 41, 0.38);
       position: relative;
       overflow: hidden;
-      margin: 12px 0;
+      margin: 14px 0;
+      animation: cardReveal 0.34s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .secret-card::before {
       content: "⚜";
       position: absolute;
-      top: 10px;
-      right: 14px;
+      top: 14px;
+      right: 18px;
       color: var(--gold);
-      opacity: 0.65;
-      font-size: 1.2rem;
+      opacity: 0.72;
+      font-size: 1.25rem;
     }
 
     .secret-card::after {
       content: "⚜";
       position: absolute;
-      bottom: 10px;
-      left: 14px;
+      bottom: 14px;
+      left: 18px;
       color: var(--gold);
-      opacity: 0.65;
-      font-size: 1.2rem;
+      opacity: 0.72;
+      font-size: 1.25rem;
     }
 
     .secret-card.is-mafia {
       border-color: var(--crimson);
-      background: linear-gradient(155deg, var(--bg-paper) 0%, var(--crimson-soft) 100%);
+      background: radial-gradient(circle at top, var(--bg-paper) 0%, var(--crimson-soft) 100%);
+      box-shadow: 0 14px 34px rgba(127, 23, 27, 0.22), inset 0 0 0 5px var(--bg-paper), inset 0 0 0 6.5px rgba(127, 23, 27, 0.35);
     }
 
     .secret-card-emblem {
-      width: 68px;
-      height: 68px;
-      margin: 0 auto 12px;
+      width: 74px;
+      height: 74px;
+      margin: 0 auto 14px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 2rem;
-      border: 2px solid var(--gold);
+      font-size: 2.15rem;
+      border: 2.5px solid var(--gold);
       background: var(--bg-paper);
       color: var(--crimson);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      box-shadow: 0 6px 16px rgba(36, 23, 13, 0.14);
     }
 
     .secret-card-title {
-      font-family: 'Thmanyah-Black', serif;
-      font-size: 1.9rem;
-      margin-bottom: 6px;
+      font-family: var(--font-cards);
+      font-size: 2.05rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--ink-primary);
     }
 
     .secret-card-desc {
-      font-size: 0.98rem;
+      font-family: var(--font-cards);
+      font-size: 1.02rem;
       color: var(--ink-secondary);
-      max-width: 420px;
-      margin: 8px auto 0;
+      max-width: 440px;
+      margin: 10px auto 0;
+      line-height: 1.75;
     }
 
+    /* Classic Card Back Privacy Curtain */
     .privacy-curtain {
-      background: var(--bg-card-alt);
+      background-color: var(--bg-card-alt);
+      background-image: repeating-linear-gradient(
+        45deg,
+        rgba(169, 124, 41, 0.06) 0px,
+        rgba(169, 124, 41, 0.06) 8px,
+        transparent 8px,
+        transparent 16px
+      );
       border: 2px dashed var(--border-strong);
-      border-radius: 20px;
-      padding: 34px 20px;
+      border-radius: 22px;
+      padding: 36px 20px;
       text-align: center;
       cursor: pointer;
       user-select: none;
-      margin: 12px 0;
+      margin: 14px 0;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .privacy-curtain:hover {
+      border-color: var(--crimson);
+      transform: translateY(-1px);
     }
 
     /* Phase Banner */
@@ -729,31 +859,31 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 10px;
-      padding: 13px 16px;
+      padding: 14px 18px;
       border-radius: var(--radius-md);
       border: 1.5px solid var(--border-strong);
-      background: var(--bg-card);
-      margin-bottom: 14px;
+      background: linear-gradient(135deg, var(--bg-paper) 0%, var(--bg-card-alt) 100%);
+      margin-bottom: 16px;
     }
 
     .phase-banner.phase-night {
-      background: #1c1722;
-      color: #f4ecd8;
-      border-color: #6d5b8c;
+      background: linear-gradient(135deg, #16111e 0%, #241b30 100%);
+      color: #f4ead6;
+      border-color: #7c679c;
     }
 
     .phase-banner.phase-night .muted {
-      color: #c2b6d6;
+      color: #c9bddb;
     }
 
     .phase-banner.phase-defense {
-      background: var(--crimson-soft);
+      background: linear-gradient(135deg, var(--crimson-soft) 0%, var(--gold-soft) 100%);
       border-color: var(--crimson);
     }
 
     .phase-name {
-      font-family: 'Thmanyah-Black', serif;
-      font-size: 1.25rem;
+      font-family: var(--font-display);
+      font-size: 1.22rem;
       display: flex;
       align-items: center;
       gap: 8px;
@@ -764,18 +894,21 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
       gap: 10px;
-      padding: 12px 16px;
-      background: var(--bg-card);
+      padding: 13px 16px;
+      background: var(--bg-paper);
       border: 1.5px solid var(--gold);
       border-radius: var(--radius-md);
-      margin-bottom: 14px;
+      margin-bottom: 16px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
     }
 
     .room-code-val {
-      font-family: 'Gali', 'Thmanyah-Black', serif;
-      font-size: 1.75rem;
-      letter-spacing: 5px;
+      font-family: var(--font-cards);
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: 6px;
       color: var(--crimson);
     }
 
@@ -784,13 +917,13 @@
       background: var(--bg-card-alt);
       border: 1.5px solid var(--gold);
       border-radius: var(--radius-md);
-      padding: 12px 14px;
-      margin-top: 14px;
+      padding: 14px 16px;
+      margin-top: 16px;
     }
 
     .mod-bar-title {
-      font-family: 'Thmanyah-Black', serif;
-      font-size: 0.95rem;
+      font-family: var(--font-display);
+      font-size: 0.98rem;
       color: var(--crimson);
       margin-bottom: 10px;
       display: flex;
@@ -807,15 +940,16 @@
     /* Defense Spotlight & Vote Change Log */
     .defense-box {
       border: 2px solid var(--crimson);
-      background: var(--crimson-soft);
+      background: linear-gradient(180deg, var(--crimson-soft) 0%, rgba(169, 124, 41, 0.08) 100%);
       border-radius: var(--radius-md);
-      padding: 14px;
+      padding: 16px;
       margin-bottom: 14px;
     }
 
     .timer-pill {
-      font-family: 'Thmanyah-Black', monospace;
-      font-size: 1.3rem;
+      font-family: var(--font-cards);
+      font-size: 1.28rem;
+      font-weight: 700;
       padding: 4px 14px;
       border-radius: 999px;
       background: var(--bg-paper);
@@ -827,29 +961,32 @@
     }
 
     .vote-change-item {
-      font-size: 0.88rem;
-      padding: 6px 10px;
-      border-radius: 8px;
+      font-family: var(--font-main);
+      font-size: 0.92rem;
+      padding: 7px 12px;
+      border-radius: 9px;
       background: var(--bg-paper);
       border: 1px solid var(--border-main);
+      border-right: 3px solid var(--crimson);
       margin-top: 6px;
     }
 
     /* Logs */
     .log-box {
-      max-height: 150px;
+      max-height: 160px;
       overflow-y: auto;
-      background: var(--bg-card);
+      background: var(--bg-paper);
       border: 1px solid var(--border-main);
       border-radius: var(--radius-sm);
-      padding: 10px 12px;
-      font-size: 0.86rem;
+      padding: 10px 14px;
+      font-family: var(--font-main);
+      font-size: 0.9rem;
       color: var(--ink-secondary);
     }
 
     .log-entry {
-      padding: 4px 0;
-      border-bottom: 1px dashed rgba(132, 111, 88, 0.25);
+      padding: 5px 0;
+      border-bottom: 1px dashed rgba(135, 108, 66, 0.28);
     }
 
     .log-entry:last-child {
@@ -860,8 +997,7 @@
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(18, 12, 8, 0.68);
-      backdrop-filter: blur(4px);
+      background: rgba(16, 10, 6, 0.76);
       z-index: 100;
       display: none;
       align-items: center;
@@ -874,40 +1010,41 @@
     }
 
     .modal-sheet {
-      background: var(--bg-paper);
+      background: linear-gradient(180deg, var(--bg-paper) 0%, var(--bg-card) 100%);
       border: 2px solid var(--gold);
       border-radius: var(--radius-lg);
-      max-width: 600px;
+      max-width: 620px;
       width: 100%;
       max-height: 86vh;
       overflow-y: auto;
-      padding: 22px 18px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      padding: 24px 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      animation: fadeSlideIn 0.22s ease;
     }
 
     .modal-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 14px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border-main);
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1.5px solid var(--border-main);
     }
 
     /* Toast */
     .toast {
       position: fixed;
-      bottom: 22px;
+      bottom: 24px;
       left: 50%;
       transform: translateX(-50%) translateY(90px);
       background: var(--ink-primary);
       color: var(--bg-paper);
-      padding: 10px 18px;
+      padding: 10px 20px;
       border-radius: 999px;
-      font-family: 'Thmanyah-Medium', serif;
-      font-size: 0.92rem;
+      font-family: var(--font-main);
+      font-size: 0.96rem;
       border: 1.5px solid var(--gold);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
       z-index: 200;
       opacity: 0;
       transition: transform 0.24s ease, opacity 0.24s ease;
@@ -924,21 +1061,24 @@
     .divider {
       height: 1px;
       background: linear-gradient(90deg, transparent, var(--border-strong), transparent);
-      margin: 16px 0;
+      margin: 18px 0;
     }
 
     .notice-box {
-      padding: 11px 14px;
+      padding: 12px 15px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--gold);
+      border-right: 4px solid var(--gold);
       background: var(--gold-soft);
-      font-size: 0.88rem;
+      font-family: var(--font-main);
+      font-size: 0.94rem;
       color: var(--ink-primary);
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .notice-error {
       border-color: var(--crimson);
+      border-right-color: var(--crimson);
       background: var(--crimson-soft);
       color: var(--crimson);
     }
@@ -949,6 +1089,7 @@
       border-radius: 50%;
       display: inline-block;
       background: var(--emerald);
+      margin-left: 4px;
     }
 
     .status-dot.offline {
@@ -960,18 +1101,27 @@
     }
 
     .guide-block {
-      background: var(--bg-card);
+      background: var(--bg-paper);
       border: 1px solid var(--border-main);
+      border-right: 3.5px solid var(--gold);
       border-radius: var(--radius-sm);
-      padding: 12px 14px;
-      margin-bottom: 10px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+      font-family: var(--font-main);
+      font-size: 0.98rem;
+      line-height: 1.8;
     }
 
     .guide-block h4 {
       margin: 0 0 6px;
-      font-family: 'Thmanyah-Black', serif;
+      font-family: var(--font-display);
       color: var(--crimson);
-      font-size: 1.02rem;
+      font-size: 1.06rem;
+    }
+
+    .guide-block strong {
+      font-family: var(--font-cards);
+      color: var(--ink-primary);
     }
   </style>
 </head>
@@ -1175,12 +1325,15 @@
           joinCode: '',
           mode: 'full', // full | free
           modPlays: false,
+          maxPlayers: 6,
           revealRoleOnDeath: true,
-          rolesConfig: { mafia: 1, godfather: 0, doctor: 1, detective: 1, sniper: 0, jester: 0, citizen: 2 },
+          rolesConfig: { mafia: 1, godfather: 0, doctor: 1, detective: 1, sniper: 0, jester: 0, citizen: 3 },
           customCards: [],
           localPlayers: ['أحمد', 'سارة', 'عمر', 'ليلى', 'خالد', 'نور'],
           newLocalPlayer: '',
         },
+        lastRenderedScreen: '',
+        pollingInFlight: false,
         // Local Pass & Play Engine State
         local: null,
         // Defense Timer
@@ -1342,6 +1495,63 @@
         return data;
       }
 
+      function getTotalCards(rolesConfig, customCards) {
+        let total = 0;
+        for (const k of ROLE_ORDER) total += Math.max(0, parseInt(rolesConfig[k], 10) || 0);
+        for (const cc of (customCards || [])) total += Math.max(0, parseInt(cc.count, 10) || 0);
+        return total;
+      }
+
+      function rebalanceRolesToCap(rolesConfig, customCards, cap) {
+        const cfg = { ...rolesConfig };
+        const customSum = (customCards || []).reduce((acc, c) => acc + Math.max(0, parseInt(c.count, 10) || 0), 0);
+        let specialSum = 0;
+        for (const k of ROLE_ORDER) {
+          if (k === 'citizen') continue;
+          cfg[k] = Math.max(0, parseInt(cfg[k], 10) || 0);
+          specialSum += cfg[k];
+        }
+        let remaining = cap - specialSum - customSum;
+        if (remaining >= 0) {
+          cfg.citizen = remaining;
+        } else {
+          cfg.citizen = 0;
+          let excess = -remaining;
+          for (const k of ['jester', 'sniper', 'godfather', 'detective', 'doctor', 'mafia']) {
+            if (excess <= 0) break;
+            const cut = Math.min(cfg[k], excess);
+            cfg[k] -= cut;
+            excess -= cut;
+          }
+        }
+        return cfg;
+      }
+
+      function adjustRoleCount(rolesConfig, customCards, key, delta, cap) {
+        const cfg = { ...rolesConfig };
+        const total = getTotalCards(cfg, customCards);
+        const cur = Math.max(0, parseInt(cfg[key], 10) || 0);
+        if (delta > 0) {
+          if (total < cap) {
+            cfg[key] = cur + 1;
+            return cfg;
+          }
+          if (key !== 'citizen' && (cfg.citizen || 0) > 0) {
+            cfg.citizen = (cfg.citizen || 0) - 1;
+            cfg[key] = cur + 1;
+            return cfg;
+          }
+          return null;
+        } else {
+          if (cur <= 0) return null;
+          cfg[key] = cur - 1;
+          if (key !== 'citizen' && getTotalCards(cfg, customCards) < cap) {
+            cfg.citizen = (cfg.citizen || 0) + 1;
+          }
+          return cfg;
+        }
+      }
+
       async function createOnlineRoom() {
         const hostName = state.setup.hostName.trim();
         if (!hostName) { showToast('أدخل اسمك أولاً'); return; }
@@ -1352,8 +1562,9 @@
             hostName,
             mode: state.setup.mode,
             modPlays: state.setup.modPlays,
+            maxPlayers: state.setup.maxPlayers,
             revealRoleOnDeath: state.setup.revealRoleOnDeath,
-            rolesConfig: state.setup.rolesConfig,
+            rolesConfig: rebalanceRolesToCap(state.setup.rolesConfig, state.setup.customCards, state.setup.maxPlayers),
             customCards: state.setup.customCards,
           });
           state.online.code = res.code;
@@ -1419,7 +1630,8 @@
       function startPolling() {
         stopPolling();
         state.online.pollingTimer = setInterval(async () => {
-          if (state.screen !== 'online_room' || !state.online.code) return;
+          if (state.screen !== 'online_room' || !state.online.code || state.pollingInFlight) return;
+          state.pollingInFlight = true;
           try {
             const res = await apiCall(
               `/api/room/state?code=${encodeURIComponent(state.online.code)}&playerId=${encodeURIComponent(state.online.playerId)}`
@@ -1433,8 +1645,10 @@
             }
           } catch (err) {
             state.online.connected = false;
+          } finally {
+            state.pollingInFlight = false;
           }
-        }, 2000);
+        }, 2500);
       }
 
       // ========================
@@ -1720,11 +1934,20 @@
       // ========================
       // RENDER HELPERS
       // ========================
-      function renderRoleConfigurator(rolesConfig, customCards, isEditable, onChangePrefix) {
-        let html = `<div class="role-list">`;
+      function renderRoleConfigurator(rolesConfig, customCards, isEditable, onChangePrefix, cap) {
+        const total = getTotalCards(rolesConfig, customCards);
+        const citCount = parseInt(rolesConfig.citizen, 10) || 0;
+        let html = `
+          <div class="cap-bar">
+            <span>توزيع البطاقات محدود بعدد اللاعبين:</span>
+            <span class="gali-badge">${total} / ${cap} بطاقة</span>
+          </div>
+          <div class="role-list">`;
         for (const key of ROLE_ORDER) {
           const def = STANDARD_ROLES[key];
           const val = parseInt(rolesConfig[key], 10) || 0;
+          const canInc = total < cap || (key !== 'citizen' && citCount > 0);
+          const canDec = val > 0;
           html += `
             <div class="role-row">
               <div class="role-info">
@@ -1735,9 +1958,9 @@
                 <span class="role-mini-desc">${def.desc}</span>
               </div>
               <div class="stepper">
-                ${isEditable ? `<button class="step-btn" data-role-dec="${key}" data-prefix="${onChangePrefix}" type="button">−</button>` : ''}
+                ${isEditable ? `<button class="step-btn" data-role-dec="${key}" data-prefix="${onChangePrefix}" ${!canDec ? 'disabled' : ''} type="button">−</button>` : ''}
                 <span class="step-val">${val}</span>
-                ${isEditable ? `<button class="step-btn" data-role-inc="${key}" data-prefix="${onChangePrefix}" type="button">+</button>` : ''}
+                ${isEditable ? `<button class="step-btn" data-role-inc="${key}" data-prefix="${onChangePrefix}" ${!canInc ? 'disabled' : ''} type="button">+</button>` : ''}
               </div>
             </div>
           `;
@@ -1896,8 +2119,19 @@
               </div>
 
               <div class="divider"></div>
-              <div class="sub-title">❖ توزيع البطاقات (يمكن تعديله داخل الغرفة أيضاً)</div>
-              ${renderRoleConfigurator(state.setup.rolesConfig, state.setup.customCards, true, 'setup')}
+              <div class="role-row" style="border-color:var(--gold); margin-bottom:12px;">
+                <div class="role-info">
+                  <span class="role-name">♛ عدد اللاعبين في الغرفة</span>
+                  <span class="role-mini-desc">توزيع الأدوار يلتزم بهذا العدد، ويمكنك زيادته لاحقاً داخل الغرفة.</span>
+                </div>
+                <div class="stepper">
+                  <button class="step-btn" id="btnSetupMaxDec" ${state.setup.maxPlayers <= (state.setup.mode === 'free' ? 2 : 4) ? 'disabled' : ''} type="button">−</button>
+                  <span class="step-val">${state.setup.maxPlayers}</span>
+                  <button class="step-btn" id="btnSetupMaxInc" ${state.setup.maxPlayers >= 24 ? 'disabled' : ''} type="button">+</button>
+                </div>
+              </div>
+              <div class="sub-title">❖ توزيع البطاقات (حسب عدد اللاعبين)</div>
+              ${renderRoleConfigurator(state.setup.rolesConfig, state.setup.customCards, true, 'setup', state.setup.maxPlayers)}
 
               <div style="margin-top:16px;">
                 <button class="btn btn-crimson" id="btnCreateRoom" type="button">♛ إنشاء الغرفة الآن</button>
@@ -1948,7 +2182,7 @@
           return `
             <section class="paper-card">
               ${topStrip}
-              <h2 class="section-title">⚜ ردهة الانتظار (${activePlayers.length} لاعبين مشاركين)</h2>
+              <h2 class="section-title">⚜ ردهة الانتظار (${activePlayers.length} / ${Math.max(r.maxPlayers || 6, activePlayers.length)} لاعبين)</h2>
               <p class="muted" style="margin-top:0;">شارك رمز الغرفة مع أصدقائك لينضم كل لاعب من هاتفه.</p>
 
               <div class="player-grid" style="margin-bottom:16px;">
@@ -1981,7 +2215,18 @@
                     <button class="seg-btn ${r.modPlays ? 'active' : ''}" data-online-mod="true" type="button">المشرف ينضم كلاعب</button>
                   </div>
                 </div>
-                ${renderRoleConfigurator(r.rolesConfig, r.customCards, true, 'online')}
+                <div class="role-row" style="border-color:var(--gold); margin-bottom:12px;">
+                  <div class="role-info">
+                    <span class="role-name">♛ عدد اللاعبين المسموح في الغرفة</span>
+                    <span class="role-mini-desc">يمكنك زيادة العدد هنا في أي لحظة قبل البدء لفتح أدوار إضافية.</span>
+                  </div>
+                  <div class="stepper">
+                    <button class="step-btn" id="btnOnlineMaxDec" ${(r.maxPlayers || 6) <= Math.max(r.mode === 'free' ? 2 : 4, activePlayers.length) ? 'disabled' : ''} type="button">−</button>
+                    <span class="step-val">${Math.max(r.maxPlayers || 6, activePlayers.length)}</span>
+                    <button class="step-btn" id="btnOnlineMaxInc" ${(r.maxPlayers || 6) >= 24 ? 'disabled' : ''} type="button">+</button>
+                  </div>
+                </div>
+                ${renderRoleConfigurator(r.rolesConfig, r.customCards, true, 'online', Math.max(r.maxPlayers || 6, activePlayers.length))}
                 <div style="margin-top:16px;">
                   <button class="btn btn-crimson" id="btnOnlineStart" type="button">♛ بدء اللعبة وتوزيع البطاقات</button>
                 </div>
@@ -2251,7 +2496,7 @@
               </div>
               <p style="margin:0 0 6px;">
                 ${accusedNames.length
-                  ? `المتهم للدفاع الآن: <strong style="font-family:'Thmanyah-Black'; font-size:1.08rem;">${esc(accusedNames.join(' و '))}</strong>`
+                  ? `المتهم للدفاع الآن: <strong style="font-family:var(--font-cards); font-size:1.15rem; font-weight:700;">${esc(accusedNames.join(' و '))}</strong>`
                   : 'لم يحصل أحد على أصوات بعد.'}
               </p>
               <p class="muted" style="margin:0;">بعد سماع الدفاع، <strong>يمكن لأي لاعب تغيير تصويته</strong> أدناه قبل أن يعتمد المشرف النتيجة النهائية.</p>
@@ -2353,8 +2598,8 @@
             </div>
 
             <div class="divider"></div>
-            <div class="sub-title">❖ البطاقات والأدوار</div>
-            ${renderRoleConfigurator(state.setup.rolesConfig, state.setup.customCards, true, 'setup')}
+            <div class="sub-title">❖ البطاقات والأدوار (محدودة بـ ${state.setup.localPlayers.length} لاعبين)</div>
+            ${renderRoleConfigurator(state.setup.rolesConfig, state.setup.customCards, true, 'setup', state.setup.localPlayers.length)}
 
             <div style="margin-top:18px;">
               <button class="btn btn-crimson" id="btnStartLocal" type="button">⚜ ابدأ اللعبة ووزّع البطاقات</button>
@@ -2385,7 +2630,7 @@
               ${!g.revealOpen ? `
                 <div class="privacy-curtain" id="btnLocalRevealToggle">
                   <div style="font-size:2rem; color:var(--crimson); margin-bottom:6px;">⚜</div>
-                  <div style="font-family:'Thmanyah-Black'; font-size:1.35rem;">سلّم الهاتف إلى: ${esc(p.name)}</div>
+                  <div style="font-family:var(--font-cards); font-size:1.45rem; font-weight:700;">سلّم الهاتف إلى: ${esc(p.name)}</div>
                   <p class="muted" style="margin:6px 0 0;">انقر هنا لكشف بطاقتك السرية</p>
                 </div>
               ` : `
@@ -2534,7 +2779,7 @@
                     <button class="btn btn-sm" id="btnResetTimer" type="button">↺</button>
                   </div>
                 </div>
-                <p style="margin:0 0 4px;">${accusedNames.length ? `المتهم: <strong style="font-family:'Thmanyah-Black';">${esc(accusedNames.join(' و '))}</strong>` : 'لا يوجد متهم محدد.'}</p>
+                <p style="margin:0 0 4px;">${accusedNames.length ? `المتهم: <strong style="font-family:var(--font-cards); font-weight:700;">${esc(accusedNames.join(' و '))}</strong>` : 'لا يوجد متهم محدد.'}</p>
                 <p class="muted" style="margin:0;">اختر اسم المصوّت أدناه ثم انقر على المتهم الجديد لتغيير تصويته بعد سماع الدفاع.</p>
               </div>
             ` : ''}
@@ -2654,6 +2899,9 @@
       // ========================
       function render() {
         const root = document.getElementById('appRoot');
+        const screenChanged = state.lastRenderedScreen !== state.screen;
+        state.lastRenderedScreen = state.screen;
+        root.classList.toggle('screen-enter', screenChanged);
         if (state.screen === 'home') root.innerHTML = renderHome();
         else if (state.screen === 'online_setup') root.innerHTML = renderOnlineSetup();
         else if (state.screen === 'online_room') root.innerHTML = renderOnlineRoom();
@@ -2719,17 +2967,58 @@
           btn.addEventListener('click', () => { Sound.play('click'); state.setup.modPlays = btn.dataset.setMod === 'true'; render(); });
         });
 
-        // Role steppers (setup & online lobby)
+        // Max players steppers (Online Setup & Online Lobby)
+        on('btnSetupMaxInc', () => {
+          if (state.setup.maxPlayers >= 24) return;
+          Sound.play('click');
+          state.setup.maxPlayers += 1;
+          state.setup.rolesConfig = rebalanceRolesToCap(state.setup.rolesConfig, state.setup.customCards, state.setup.maxPlayers);
+          render();
+        });
+        on('btnSetupMaxDec', () => {
+          const minP = state.setup.mode === 'free' ? 2 : 4;
+          if (state.setup.maxPlayers <= minP) return;
+          Sound.play('click');
+          state.setup.maxPlayers -= 1;
+          state.setup.rolesConfig = rebalanceRolesToCap(state.setup.rolesConfig, state.setup.customCards, state.setup.maxPlayers);
+          render();
+        });
+        on('btnOnlineMaxInc', () => {
+          const r = state.online.room;
+          if (!r) return;
+          const activeLen = r.players.filter((p) => !p.isObserver).length;
+          const nextMax = Math.min(24, Math.max(r.maxPlayers || 6, activeLen) + 1);
+          const nextCfg = rebalanceRolesToCap(r.rolesConfig, r.customCards, nextMax);
+          sendOnlineAction('update_config', { maxPlayers: nextMax, rolesConfig: nextCfg });
+        });
+        on('btnOnlineMaxDec', () => {
+          const r = state.online.room;
+          if (!r) return;
+          const activeLen = r.players.filter((p) => !p.isObserver).length;
+          const minP = Math.max(r.mode === 'free' ? 2 : 4, activeLen);
+          const curMax = Math.max(r.maxPlayers || 6, activeLen);
+          if (curMax <= minP) return;
+          const nextMax = curMax - 1;
+          const nextCfg = rebalanceRolesToCap(r.rolesConfig, r.customCards, nextMax);
+          sendOnlineAction('update_config', { maxPlayers: nextMax, rolesConfig: nextCfg });
+        });
+
+        // Role steppers (capped by player count)
         root.querySelectorAll('[data-role-inc]').forEach((btn) => {
           btn.addEventListener('click', () => {
             Sound.play('click');
             const key = btn.dataset.roleInc;
             if (btn.dataset.prefix === 'online' && state.online.room) {
-              const cfg = { ...state.online.room.rolesConfig };
-              cfg[key] = Math.min(12, (parseInt(cfg[key], 10) || 0) + 1);
-              sendOnlineAction('update_config', { rolesConfig: cfg });
+              const r = state.online.room;
+              const cap = Math.max(r.maxPlayers || 6, r.players.filter((p) => !p.isObserver).length);
+              const nextCfg = adjustRoleCount(r.rolesConfig, r.customCards, key, 1, cap);
+              if (!nextCfg) { showToast('وصلت للحد الأقصى — زِد عدد اللاعبين أولاً'); return; }
+              sendOnlineAction('update_config', { rolesConfig: nextCfg });
             } else {
-              state.setup.rolesConfig[key] = Math.min(12, (parseInt(state.setup.rolesConfig[key], 10) || 0) + 1);
+              const cap = state.screen === 'local_setup' ? state.setup.localPlayers.length : state.setup.maxPlayers;
+              const nextCfg = adjustRoleCount(state.setup.rolesConfig, state.setup.customCards, key, 1, cap);
+              if (!nextCfg) { showToast('وصلت للحد الأقصى — زِد عدد اللاعبين أولاً'); return; }
+              state.setup.rolesConfig = nextCfg;
               render();
             }
           });
@@ -2740,11 +3029,16 @@
             Sound.play('click');
             const key = btn.dataset.roleDec;
             if (btn.dataset.prefix === 'online' && state.online.room) {
-              const cfg = { ...state.online.room.rolesConfig };
-              cfg[key] = Math.max(0, (parseInt(cfg[key], 10) || 0) - 1);
-              sendOnlineAction('update_config', { rolesConfig: cfg });
+              const r = state.online.room;
+              const cap = Math.max(r.maxPlayers || 6, r.players.filter((p) => !p.isObserver).length);
+              const nextCfg = adjustRoleCount(r.rolesConfig, r.customCards, key, -1, cap);
+              if (!nextCfg) return;
+              sendOnlineAction('update_config', { rolesConfig: nextCfg });
             } else {
-              state.setup.rolesConfig[key] = Math.max(0, (parseInt(state.setup.rolesConfig[key], 10) || 0) - 1);
+              const cap = state.screen === 'local_setup' ? state.setup.localPlayers.length : state.setup.maxPlayers;
+              const nextCfg = adjustRoleCount(state.setup.rolesConfig, state.setup.customCards, key, -1, cap);
+              if (!nextCfg) return;
+              state.setup.rolesConfig = nextCfg;
               render();
             }
           });
@@ -2846,12 +3140,14 @@
           if (state.setup.localPlayers.length >= 24) { showToast('الحد الأقصى 24 لاعباً'); return; }
           state.setup.localPlayers.push(val);
           state.setup.newLocalPlayer = '';
+          state.setup.rolesConfig = rebalanceRolesToCap(state.setup.rolesConfig, state.setup.customCards, state.setup.localPlayers.length);
           Sound.play('click');
           render();
         });
         root.querySelectorAll('[data-rm-local]').forEach((btn) => {
           btn.addEventListener('click', () => {
             state.setup.localPlayers.splice(parseInt(btn.dataset.rmLocal, 10), 1);
+            state.setup.rolesConfig = rebalanceRolesToCap(state.setup.rolesConfig, state.setup.customCards, state.setup.localPlayers.length);
             Sound.play('click');
             render();
           });
@@ -2989,10 +3285,20 @@
         const card = { id: 'cc_' + Date.now(), name, team, hasNightAction, actionLabel: 'تنفيذ القدرة الليلية', desc, count };
 
         if (customCardTargetPrefix === 'online' && state.online.room) {
-          const cards = [...state.online.room.customCards, card];
-          sendOnlineAction('update_config', { customCards: cards });
+          const r = state.online.room;
+          const cap = Math.max(r.maxPlayers || 6, r.players.filter((p) => !p.isObserver).length);
+          const cards = [...r.customCards, card];
+          const nonCit = getTotalCards({ ...r.rolesConfig, citizen: 0 }, cards);
+          if (nonCit > cap) { showToast(`البطاقات تتجاوز عدد اللاعبين (${cap}) — زِد عدد اللاعبين أولاً`); return; }
+          const nextCfg = rebalanceRolesToCap(r.rolesConfig, cards, cap);
+          sendOnlineAction('update_config', { customCards: cards, rolesConfig: nextCfg });
         } else {
-          state.setup.customCards.push(card);
+          const cap = state.screen === 'local_setup' ? state.setup.localPlayers.length : state.setup.maxPlayers;
+          const cards = [...state.setup.customCards, card];
+          const nonCit = getTotalCards({ ...state.setup.rolesConfig, citizen: 0 }, cards);
+          if (nonCit > cap) { showToast(`البطاقات تتجاوز عدد اللاعبين (${cap}) — زِد عدد اللاعبين أولاً`); return; }
+          state.setup.customCards = cards;
+          state.setup.rolesConfig = rebalanceRolesToCap(state.setup.rolesConfig, cards, cap);
           render();
         }
 
